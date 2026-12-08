@@ -1,0 +1,12 @@
+Make a premium website for me :
+- name : Pranav Kumar
+- Professional : Video editor
+- Make the portfolio premium and professional and that meets the industry standards UI
+- strictly use the /nextjs-shadcn and /ui-ux-pro-max skills for design the protfolio
+- make the UI less curve edges (make the edges with no rounded )
+- use your 100% creativity with your 100% knowlege
+- each and everything should be perfect and premium
+- also each and everything should be professional, all the data and each and everything should be in /constants folder
+- and all the portfolio data should be inside the constants folder with the file_name.ts file
+- keep the codebase perfect and professional
+- also create a data.md file where what are the things i need to provide as a human, cos everything of building part is going to be build by the agent
